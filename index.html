@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Quiz trắc nghiệm Tư tưởng Hồ Chí Minh đã lọc trùng: chọn theo chương, sub-chương, chọn tất cả, trộn câu hỏi và đáp án."
+    />
+    <meta name="theme-color" content="#f4eee4" />
+    <meta name="color-scheme" content="light dark" />
+    <title>TTHCM Quiz — Ôn tập theo chương</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23961b23'/%3E%3Cpath d='M15 19h12c4 0 5 2 5 6v23c-2-2-5-3-8-3H15zm34 0H37c-4 0-5 2-5 6v23c2-2 5-3 8-3h9z' fill='%23fff7ea'/%3E%3C/svg%3E"
+    />
+    <script>
+      // Đặt theme sớm để tránh nháy nền sáng khi người dùng đang ở chế độ tối.
+      (function () {
+        try {
+          var saved = JSON.parse(localStorage.getItem('tthcm-quiz-settings-v1') || 'null');
+          var theme =
+            saved && (saved.theme === 'dark' || saved.theme === 'light')
+              ? saved.theme
+              : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light';
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.style.colorScheme = theme;
+          document.documentElement.style.backgroundColor = theme === 'dark' ? '#12100d' : '#f4eee4';
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#12100d' : '#f4eee4');
+        } catch (error) {
+          /* localStorage có thể bị chặn — app sẽ tự fallback về theme mặc định. */
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,2307 @@
+{
+  "meta": {
+    "title": "Ôn tập Tư tưởng Hồ Chí Minh",
+    "totalSource": 164,
+    "totalUnique": 134,
+    "removedDuplicates": 30,
+    "duplicateGroups": 20,
+    "chapterCount": 5,
+    "subchapterCount": 10,
+    "emptyTopics": [
+      "Chương 1",
+      "mục 2.3",
+      "mục 4.3",
+      "mục 5.2",
+      "mục 5.3",
+      "mục 6.2",
+      "mục 6.3",
+      "mục 6.4"
+    ],
+    "sources": {
+      "Q": {
+        "file": "Quiz trên lớp của thầy PDA @ HK222.csv",
+        "label": "Quiz trên lớp (PDA)",
+        "total": 60,
+        "kept": 45,
+        "removed": 15
+      },
+      "R": {
+        "file": "Review_TT_HCM.csv",
+        "label": "Review_TT_HCM",
+        "total": 94,
+        "kept": 88,
+        "removed": 6
+      },
+      "P": {
+        "file": "phan duy anh.csv",
+        "label": "phan duy anh",
+        "total": 10,
+        "kept": 1,
+        "removed": 9
+      }
+    }
+  },
+  "chapters": [
+    {
+      "id": "2",
+      "title": "Cơ sở, quá trình hình thành và phát triển TTHCM",
+      "count": 22,
+      "subchapters": [
+        {
+          "id": "2.1",
+          "title": "Cơ sở hình thành TTHCM",
+          "count": 17
+        },
+        {
+          "id": "2.2",
+          "title": "Quá trình hình thành và phát triển TTHCM",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "TTHCM về độc lập dân tộc và CNXH",
+      "count": 59,
+      "subchapters": [
+        {
+          "id": "3.1",
+          "title": "TTHCM về độc lập dân tộc",
+          "count": 29
+        },
+        {
+          "id": "3.2",
+          "title": "TTHCM về CNXH và xây dựng CNXH ở Việt Nam",
+          "count": 27
+        },
+        {
+          "id": "3.3",
+          "title": "TTHCM về mối quan hệ giữa độc lập dân tộc và CNXH",
+          "count": 2
+        },
+        {
+          "id": "3.4",
+          "title": "Vận dụng TTHCM về độc lập dân tộc gắn liền với CNXH trong sự nghiệp cách mạng Việt Nam giai đoạn hiện nay",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "TTHCM về Đảng CSVN và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "count": 39,
+      "subchapters": [
+        {
+          "id": "4.1",
+          "title": "TTHCM về Đảng Cộng sản Việt Nam",
+          "count": 17
+        },
+        {
+          "id": "4.2",
+          "title": "TTHCM về Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+          "count": 22
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "TTHCM về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "count": 13,
+      "subchapters": [
+        {
+          "id": "5.1",
+          "title": "TTHCM về đại đoàn kết toàn dân tộc",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "TTHCM về văn hóa, đạo đức, con người",
+      "count": 1,
+      "subchapters": [
+        {
+          "id": "6.1",
+          "title": "TTHCM về văn hóa",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Quốc tế Cộng sản (Quốc tế III) ra đời vào ngày tháng năm nào?",
+      "options": [
+        "03/02/1919",
+        "02/03/1919",
+        "01/03/1919.",
+        "03/01/1919."
+      ],
+      "answer": 1,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 3"
+      ]
+    },
+    {
+      "id": "q002",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Nhân vật nào sau đây KHÔNG PHẢI là thủ lĩnh của phong trào yêu nước theo khuynh hướng tư sản.",
+      "options": [
+        "Phan Bội Châu",
+        "Hoàng Hoa Thám",
+        "Phan Châu Trinh",
+        "Lương Văn Can."
+      ],
+      "answer": 1,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 4"
+      ]
+    },
+    {
+      "id": "q003",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Ý nào sau đây miêu tả đúng hoàn cảnh của giai cấp công nhân Việt Nam cuối thế kỉ XIX?",
+      "options": [
+        "Được giác ngộ chủ nghĩa Mác – Lê-nin.",
+        "Lực lượng ít ỏi, không ổn định.",
+        "Có ý thức kỉ luật, tinh thần đoàn kết.",
+        "Nhiều phong trào công nhân đã nổ ra."
+      ],
+      "answer": 1,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 5"
+      ]
+    },
+    {
+      "id": "q004",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Phương pháp học tập của Hồ Chí Minh là gì?",
+      "options": [
+        "Học ở tài liệu, sách báo, radio, thực tế hoạt động cách mạng và học ở nhân dân.",
+        "Học từ những bài học thực tiễn, thực tế hoạt động cách mạng và học ở nhân dân.",
+        "Học ở nhà trường, sách vở, trong thực tế hoạt động cách mạng, học ở nhân dân.",
+        "Học từ quá trình sống, làm việc, nghiên cứu lý luận và tham gia đấu tranh trong thực tế cách mạng ở nhiều nơi trên thế giới."
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 8"
+      ]
+    },
+    {
+      "id": "q005",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Nhân tố quyết định đến thành công của Hồ Chí Minh là gì?",
+      "options": [
+        "Lý tưởng cao cả và hoài bão lớn.",
+        "Ý chí, nghị lực to lớn",
+        "Bản lĩnh tư duy độc lập.",
+        "Phẩm chất cá nhân."
+      ],
+      "answer": 3,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 9"
+      ]
+    },
+    {
+      "id": "q006",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Việc học ngoại ngữ đã phản ánh điều gì trong con người Hồ Chí Minh?",
+      "options": [
+        "Lý tưởng cao cả.",
+        "Tư duy độc lập.",
+        "Ý chí, nghị lực to lớn.",
+        "Sự linh hoạt."
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 11"
+      ]
+    },
+    {
+      "id": "q007",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Hình thức đấu tranh ban đầu của công nhân Việt Nam là gì?",
+      "options": [
+        "Đấu tranh chính trị",
+        "Đấu tranh văn hóa",
+        "Đấu tranh kinh tế",
+        "Đấu tranh xã hội"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 15"
+      ]
+    },
+    {
+      "id": "q008",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Đâu là tiền đề lý luận quan trọng nhất, có vai trò quyết định trong việc hình thành tư tưởng Hồ Chí Minh?",
+      "options": [
+        "Chủ nghĩa yêu nước Việt Nam",
+        "Tinh hoa văn hóa phương Tây",
+        "Tinh hoa văn hóa phương Đông",
+        "Chủ nghĩa Mác – Lênin"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 32"
+      ]
+    },
+    {
+      "id": "q009",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Sự khai thác thuộc địa một cách mạnh mẽ của thực dân Pháp đã khiến xã hội Việt Nam xuất hiện điều gì?",
+      "options": [
+        "Sự mâu thuẫn sâu sắc giữa địa chủ và nông dân",
+        "Sự biến đổi về cơ cấu giai cấp, tầng lớp xã hội",
+        "Sự phát triển vượt bậc của giai cấp địa chủ",
+        "Sự hình thành lớp thợ thủ công, tiểu thương mới"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 33"
+      ]
+    },
+    {
+      "id": "q010",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Phong trào Đông Du, phong trào Duy Tân và phong trào Đông Kinh nghĩa thục đều có điểm chung là gì?",
+      "options": [
+        "Đều thu hút sự tham gia của giai cấp nông dân",
+        "Đều do giai cấp tư sản dân tộc lãnh đạo",
+        "Đều theo khuynh hướng dân chủ tư sản",
+        "Đều nổ ra mạnh mẽ ở khu vực Nam bộ"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 34"
+      ]
+    },
+    {
+      "id": "q011",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Vào những năm cuối thế kỉ XIX ở Việt Nam, các cuộc khởi nghĩa vũ trang chống thực dân Pháp dưới ngọn cờ Cần Vương đều thất bại đã chứng tỏ điều gì?",
+      "options": [
+        "Tư tưởng phong kiến tỏ ra lỗi thời trước các nhiệm vụ lịch sử",
+        "Giai cấp địa chủ không phải là lực lượng lãnh đạo cách mạng",
+        "Sự bạc nhược, chấp nhận làm tay sai của triều đình nhà Nguyễn",
+        "Giai cấp nông dân chưa được phát huy sức mạnh của mình"
+      ],
+      "answer": 0,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 35"
+      ]
+    },
+    {
+      "id": "q012",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Tầng lớp mới xuất hiện trong xã hội Việt Nam vào những năm cuối thế kỷ XIX là?",
+      "options": [
+        "Công nhân",
+        "Tiểu tư sản",
+        "Tư sản",
+        "Nông dân"
+      ],
+      "answer": 0,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 36"
+      ]
+    },
+    {
+      "id": "q013",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Khát vọng đi đến một thế giới đại đồng với hòa bình, không có chiến tranh, các dân tộc quan hệ hữu nghị được Hồ Chí Minh tiếp thu từ?",
+      "options": [
+        "Mặc Tử",
+        "Hàn Phi Tử",
+        "Khổng Tử",
+        "Lão Tử"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 37"
+      ]
+    },
+    {
+      "id": "q014",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Hồ Chí Minh trở thành người cộng sản dựa trên cơ sở?",
+      "options": [
+        "Hiểu biết sâu sắc, bổ sung, phát triển các giá trị truyền thống tốt đẹp Việt Nam",
+        "Hiểu biết sâu sắc, nắm vững nguyên lý cách mạng của Chủ nghĩa Mác – Lênin",
+        "Hiểu biết sâu sắc kho tàng tri thức nhân loại từ cổ chí kim, từ Đông sang Tây",
+        "Hiểu biết sâu sắc, vận dụng sáng tạo nhiều lý thuyết cách mạng của thế giới"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 38"
+      ]
+    },
+    {
+      "id": "q015",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Các phong trào yêu nước theo khuynh hướng dân chủ tư sản ở Việt Nam đầu thế kỷ XX đều thất bại có nguyên nhân sâu xa là gì?",
+      "options": [
+        "Người lãnh đạo chưa có đường lối đúng",
+        "Không phát huy được vai trò của công nhân",
+        "Các tổ chức chưa có phương pháp đúng",
+        "Giai cấp tư sản dân tộc còn non yếu"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 39"
+      ]
+    },
+    {
+      "id": "q016",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Các phong trào đấu tranh nào đã tạo điều kiện thuận lợi để chủ nghĩa Mác – Lênin xâm nhập, truyền bá vào Việt Nam đầu thế kỷ XX?",
+      "options": [
+        "Phong trào công nhân và các phong trào yêu nước",
+        "Phong trào công nhân và phong trào trí thức",
+        "Phong trào nông dân và các phong trào yêu nước",
+        "Phong trào tiểu tư sản và phong trào nông dân"
+      ],
+      "answer": 0,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 40"
+      ]
+    },
+    {
+      "id": "q017",
+      "chapter": "2",
+      "subchapter": "2.1",
+      "question": "Tinh thần sống gắn bó với thiên nhiên, hòa đồng với thiên nhiên và biết bảo vệ môi trường sống được Hồ Chí Minh tiếp thu từ?",
+      "options": [
+        "Mặc Tử",
+        "Khổng Tử",
+        "Trang Tử",
+        "Lão Tử"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 41"
+      ]
+    },
+    {
+      "id": "q018",
+      "chapter": "2",
+      "subchapter": "2.2",
+      "question": "Ngày sinh của Bác Hồ là",
+      "options": [
+        "03/02/1890",
+        "19/05/1889",
+        "03/02/1890.",
+        "19/05/1890."
+      ],
+      "answer": 3,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 2"
+      ]
+    },
+    {
+      "id": "q019",
+      "chapter": "2",
+      "subchapter": "2.2",
+      "question": "Chủ tịch Hồ Chí Minh mất vào ngày tháng năm nào?",
+      "options": [
+        "03/09/1969",
+        "02/09/1968",
+        "03/09/1968.",
+        "02/09/1969."
+      ],
+      "answer": 3,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 6"
+      ]
+    },
+    {
+      "id": "q020",
+      "chapter": "2",
+      "subchapter": "2.2",
+      "question": "Theo Hồ Chí Minh, mục tiêu và động lực của cách mạng là? (Không nhớ rõ 4 đáp án)",
+      "options": [
+        "Con người",
+        "Chính trị",
+        "Kinh tế.",
+        "Văn hoá."
+      ],
+      "answer": 3,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 7"
+      ]
+    },
+    {
+      "id": "q021",
+      "chapter": "2",
+      "subchapter": "2.2",
+      "question": "Hồ Chí Minh đã đi qua bao nhiêu nước trên thế giới?",
+      "options": [
+        "gần 20 nước",
+        "gần 30 nước",
+        "gần 40 nước.",
+        "gần 50 nước."
+      ],
+      "answer": 1,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 10"
+      ]
+    },
+    {
+      "id": "q022",
+      "chapter": "2",
+      "subchapter": "2.2",
+      "question": "Việc lựa chọn khuynh hướng chính trị vô sản đã chứng tỏ điều gì ở Hồ Chí Minh?",
+      "options": [
+        "Sự nhiệt thành cách mạng, kiên trì theo đuổi mục tiêu chính trị giải phóng dân tộc",
+        "Sự khổ công tìm tòi, học tập để chiếm lĩnh đỉnh cao tri thức nhân loại và thời đại",
+        "Sự vượt qua hạn chế về tư tưởng của các sĩ phu và nhà cách mạng đương thời",
+        "Sự nhạy bén trong tiếp cận và phân tích các học thuyết chính trị phương Tây"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 85"
+      ]
+    },
+    {
+      "id": "q023",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "“Lòng cách mệnh càng bền, chí cách mạng càng quyết” là nhận xét của Hồ Chí Minh về",
+      "options": [
+        "Nông dân",
+        "Trí thức",
+        "Tiểu tư sản.",
+        "Tư sản."
+      ],
+      "answer": 0,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 12"
+      ]
+    },
+    {
+      "id": "q024",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Nhận định trong cách mạng giải phóng dân tộc “sĩ, công nông thương đều nhất trí chống lại cường quyền” của Hồ Chí Minh muốn nói về điều gì?",
+      "options": [
+        "Chưa nên đề cao đấu tranh giai cấp trong cách mạng dân tộc.",
+        "Chưa đặt nhiệm vụ giải phóng giai cấp trong cách mạng dân tộc.",
+        "Chưa phân chia giai cấp trong cách mạng dân tộc.",
+        "Đã đặt nhiệm vụ giải phóng giai cấp trong cách mạng dân tộc."
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 13"
+      ]
+    },
+    {
+      "id": "q025",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Con đường cách mạng của Hồ Chí Minh là?",
+      "options": [
+        "Đoàn kết toàn dân đứng dây khởi nghĩa.",
+        "Độc lập dân tộc gắn liền với chủ nghĩa tư bản.",
+        "Độc lập dân tộc gắn liền với chủ nghĩa xã hội.",
+        "Độc lập dân tộc gắn liền với chủ nghĩa cộng sản."
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 14"
+      ]
+    },
+    {
+      "id": "q026",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Quan điểm Đảng Lao động Việt Nam là đảng của dân tộc Việt Nam được Hồ Chí Minh nêu ra vào năm nào?",
+      "options": [
+        "1951.",
+        "1952.",
+        "1953.",
+        "1954."
+      ],
+      "answer": 0,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 15"
+      ]
+    },
+    {
+      "id": "q027",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Theo Hồ Chí Minh, đâu là điều kiện để giải phóng giai cấp?",
+      "options": [
+        "Phải có chính đảng của giai cấp.",
+        "Phải tập hợp sức mạnh của toàn dân.",
+        "Phải giải phóng dân tộc khỏi ách thống trị.",
+        "Phải hình thành đường lối cách mạng trong giai cấp."
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 16"
+      ]
+    },
+    {
+      "id": "q028",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Sự thất bại của các phong trào yêu nước trong giai đoạn cuối TK19- đầu TK20 thể hiện điều gì?",
+      "options": [
+        "Sự khủng hoảng về đường lối cách mạng.",
+        "Sự bạc nhược của triều đình phong kiến.",
+        "Sự cần thiết phải có chính đảng.",
+        "Sự thiếu vắng vai trò của giai cấp công nhân."
+      ],
+      "answer": 0,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 17"
+      ]
+    },
+    {
+      "id": "q029",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Theo Hồ Chí Minh, các giá trị tự do và bình đẳng ở thuộc địa An Nam mang tính chất",
+      "options": [
+        "Phổ biến",
+        "Đại chúng.",
+        "Giả hiệu.",
+        "Tư sản."
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 18"
+      ]
+    },
+    {
+      "id": "q030",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Hồ Chí Minh khẳng định phương hướng phát triển của dân tộc trong thời đại mới là gì?",
+      "options": [
+        "Phong kiến",
+        "Tư bản chủ nghĩa",
+        "Xã hội chủ nghĩa.",
+        "Cộng sản chủ nghĩa."
+      ],
+      "answer": 3,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 19"
+      ]
+    },
+    {
+      "id": "q031",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Yếu tố nào quy định những yêu cầu và nội dung trước mắt của cuộc đấu tranh giành độc lập?",
+      "options": [
+        "Khát khao được độc lập dân tộc của nhân dân.",
+        "Ước nguyện được giải phóng của con người.",
+        "Phương hướng phát triển của cách mạng.",
+        "Sức mạnh của kẻ thù."
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 20"
+      ]
+    },
+    {
+      "id": "q032",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Theo Quốc tế Cộng sản, mối quan hệ giữa chống đế quốc và chống phong kiến là?",
+      "options": [
+        "Chống phong kiến từng bước rồi mới chống đế quốc",
+        "Chống đế quốc từng bước rồi mới chống phong kiến.",
+        "Chống phong kiến phụ thuộc vào chống đế quốc",
+        "Chống đế quốc đồng thời với chống phong kiến."
+      ],
+      "answer": 3,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 21"
+      ]
+    },
+    {
+      "id": "q033",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Theo Hồ Chí Minh, muốn đấu tranh thắng lợi, quần chúng nhân dân phải?",
+      "options": [
+        "Được ăn no, mặc đủ và đoàn kết đấu tranh.",
+        "Kiên quyết đấu tranh không khoan nhượng.",
+        "Tổ chức rất chặt chẽ và chí khí phải kiên quyết.",
+        "Phát huy truyền thống yêu nước bất khuất của dân tộc"
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 37",
+        "Review_TT_HCM.csv:dòng 18"
+      ]
+    },
+    {
+      "id": "q034",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Theo Hồ Chí Minh, ở Việt Nam, giai cấp công nhân là gì của giai cấp nông dân?",
+      "options": [
+        "Đồng minh tự nhiên.",
+        "Kẻ thù tự nhiên.",
+        "Lãnh đạo tự nhiên.",
+        "Đối thủ tự nhiên."
+      ],
+      "answer": 0,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 39"
+      ]
+    },
+    {
+      "id": "q035",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Trong tư tưởng Hồ Chí Minh, lực lượng nào được xem là “ngòi nổ” cho các phong trào yêu nước bùng lên chống thực dân và tay sai?",
+      "options": [
+        "Địa chủ.",
+        "Nông dân.",
+        "Trí thức.",
+        "Công nhân."
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 40",
+        "Review_TT_HCM.csv:dòng 16"
+      ]
+    },
+    {
+      "id": "q036",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Theo Hồ Chí Minh, sở dĩ giai cấp công nhân giữ vai trò lãnh đạo cách mạng vì?",
+      "options": [
+        "Giai cấp công nhân được sự ủng hộ từ nông dân, trí thức.",
+        "Giai cấp công nhân có số lượng đông đảo nhất.",
+        "Giai cấp công nhân có xuất thân từ nông dân.",
+        "Giai cấp công nhân có chủ nghĩa Mác-Lênin"
+      ],
+      "answer": 3,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 41",
+        "Review_TT_HCM.csv:dòng 14"
+      ]
+    },
+    {
+      "id": "q037",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Trong chế độ thuộc địa, yêu cầu cao nhất của người nông dân là gì?",
+      "options": [
+        "Xã hội bình đẳng",
+        "Chia lại ruộng đất",
+        "Độc lập tự do",
+        "Cuộc sống ấm no"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 43"
+      ]
+    },
+    {
+      "id": "q038",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Theo Hồ Chí Minh, do giai cấp công nhân và nông dân bị bóc lột nặng nề nhất nên họ?",
+      "options": [
+        "Có khả năng tiếp thu lý luận cách mạng nhất",
+        "Có ý chí cách mạng kiên quyết nhất",
+        "Có tinh thần yêu nước lớn nhất",
+        "Có sức mạnh cách mạng lớn nhất"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 47"
+      ]
+    },
+    {
+      "id": "q039",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc ở thuộc địa và cách mạng vô sản ở chính quốc có mối quan hệ như thế nào?",
+      "options": [
+        "Mối quan hệ chính – phụ",
+        "Mối quan hệ phụ thuộc",
+        "Mối hệ độc lập",
+        "Mối quan hệ bình đẳng"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 48"
+      ]
+    },
+    {
+      "id": "q040",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Chọn phương án sai: Theo tư tưởng Hồ Chí Minh: Cách mạng giải phóng dân tộc trong thời đại mới phải do Đảng Cộng sản lãnh đạo để:",
+      "options": [
+        "Tổ chức và tập hợp quần chúng",
+        "Thực hiện mục tiêu xây dựng thành công chủ nghĩa xã hội",
+        "Đoàn kết với giai cấp vô sản và các dân tộc thuộc địa trên thế giới",
+        "Thức tỉnh và giác ngộ quần chúng"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 50"
+      ]
+    },
+    {
+      "id": "q041",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Theo tư tưởng Hồ Chí Minh, đặc điểm xã hội nào quy định tính chất, nhiệm vụ hàng đầu của cuộc cách mạng giải phóng dân tộc?",
+      "options": [
+        "Chế độ phong kiến chấp nhận nền bảo hộ, hệ tư tưởng phong kiến tỏ ra lỗi thời",
+        "Giai cấp công nhân và nông dân bị áp bức, bóc lột nặng nề nhất",
+        "Mâu thuẫn sâu sắc giữa dân tộc bị áp bức với chủ nghĩa thực dân",
+        "Các phong trào đấu tranh yêu nước đều bị thực dân Pháp dìm trong biển máu"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 51"
+      ]
+    },
+    {
+      "id": "q042",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Theo Hồ Chí Minh, để đưa quần chúng nhân dân tham gia vào cuộc đấu tranh giành độc lập tự do cho dân tộc, trước hết cần phải?",
+      "options": [
+        "Đoàn kết họ, tổ chức họ, huấn luyện họ, thức tỉnh họ",
+        "Thức tỉnh họ, tổ chức họ, đoàn kết họ, huấn luyện họ",
+        "Tổ chức họ, huấn luyện họ, thức tỉnh họ, đoàn kết họ",
+        "Huấn luyện họ, đoàn kết họ, thức tỉnh họ, tổ chức họ"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 64"
+      ]
+    },
+    {
+      "id": "q043",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Theo Hồ Chí Minh, độc lập, tự do là quyền:",
+      "options": [
+        "Thiêng liêng và bất khả xâm phạm của tất cả các dân tộc",
+        "Giành cho tất cả các dân tộc bị áp bức ở Á Đông",
+        "Bất khả xâm phạm của tất cả các cộng đồng trên thế giới",
+        "Thiêng liêng nhất của tất cả các dân tộc ở Đông Dương"
+      ],
+      "answer": 0,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 68"
+      ]
+    },
+    {
+      "id": "q044",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Theo tư tưởng Hồ Chí Minh, phương thức hành động để giành độc lập cho dân tộc Việt Nam là gì?",
+      "options": [
+        "Kháng chiến quần chúng",
+        "Bạo động quần chúng",
+        "Nổi loạn quần chúng",
+        "Khởi nghĩa quần chúng"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 70"
+      ]
+    },
+    {
+      "id": "q045",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn thắng lợi phải như thế nào?",
+      "options": [
+        "Đi theo con đường cách mạng của các bậc tiền bối Việt Nam",
+        "Đi theo con đường cách mạng vô sản",
+        "Đi theo con đường cách mạng Pháp, Mĩ",
+        "Đi theo con đường Cách mạng Tháng Mười Nga"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 75"
+      ]
+    },
+    {
+      "id": "q046",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc có khả năng chủ động giành thắng lợi trước cách mạng vô sản ở chính quốc vì:",
+      "options": [
+        "Vô sản chính quốc không có khả năng làm cách mạng triệt để",
+        "Lực lượng cách mạng ở thuộc địa đông và mạnh hơn lực lượng cách mạng ở chính quốc",
+        "Nọc độc và sức sống của con rắn độc tư bản chủ nghĩa tập trung ở thuộc địa hơn là ở các nước chính quốc",
+        "Kẻ thù ở thuộc địa yếu hơn kẻ thù của giai cấp vô sản ở chính quốc"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 77"
+      ]
+    },
+    {
+      "id": "q047",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Lí do Hồ Chí Minh không lựa chọn con đường cách mạng tư sản là gì?",
+      "options": [
+        "Vì Việt Nam có quá ít nhà tư sản",
+        "Vì cách mạng tư sản ít người biết",
+        "Vì tư sản Việt Nam nhỏ bé về số lượng non kém về chất lượng",
+        "Vì cách mạng tư sản là không triệt để"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 79"
+      ]
+    },
+    {
+      "id": "q048",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Hồ Chí Minh coi sức mạnh và năng lực sáng tạo của nhân dân có vai trò gì đối với cuộc cách mạng giải phóng dân tộc?",
+      "options": [
+        "Nhân tố vững chắc đảm bảo thắng lợi",
+        "Nhân tố then chốt đảm bảo thắng lợi",
+        "Nhân tố cơ bản đảm bảo thắng lợi",
+        "Nhân tố quan trọng đảm bảo thắng lợi"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 80"
+      ]
+    },
+    {
+      "id": "q049",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Đâu là điểm độc đáo trong phương pháp cách mạng giải phóng dân tộc của Hồ Chí Minh?",
+      "options": [
+        "Xác định trung, tiểu địa chủ và tư sản dân tộc là “bầu bạn cách mạng”",
+        "Lấy liên minh công – nông làm nền tảng cách mạng",
+        "Trường kỳ kháng chiến tiêu hao sinh lực địch",
+        "Kết hợp các quy luật của khởi nghĩa và chiến tranh"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 82"
+      ]
+    },
+    {
+      "id": "q050",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Theo Hồ Chí Minh, bạo lực cách mạng giải phóng dân tộc phải dựa vào",
+      "options": [
+        "Một quân đội chính quy, có đủ các quân chủng và binh chủng hiện đại",
+        "Ba thứ quân: Bộ đội, chủ lực, bộ đội địa phương và dân quân du kích",
+        "Lực lượng chính trị của quần chúng và lực lượng vũ trang nhân dân",
+        "Lực lượng vũ trang cách mạng được tổ chức và giác ngộ chính trị"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 86"
+      ]
+    },
+    {
+      "id": "q051",
+      "chapter": "3",
+      "subchapter": "3.1",
+      "question": "Tư tưởng bạo lực cách mạng của Hồ Chí Minh gắn bó hữu cơ với điều gì?",
+      "options": [
+        "Nhân đạo, hòa bình",
+        "Nhân văn, hòa bình",
+        "Tự do, hòa bình",
+        "Dân chủ, hòa bình"
+      ],
+      "answer": 0,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 94"
+      ]
+    },
+    {
+      "id": "q052",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Theo Hồ Chí Minh, đâu là nguồn động lực giữ vai trò quyết định trong xây dựng chủ nghĩa xã hội.",
+      "options": [
+        "Giáo dục",
+        "Nhân dân",
+        "Vật chất.",
+        "Tinh thần."
+      ],
+      "answer": 1,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 22",
+        "Review_TT_HCM.csv:dòng 5"
+      ]
+    },
+    {
+      "id": "q053",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Theo Hồ Chí Minh, chỉ có chủ nghĩa xã hội mới bảo đảm cho những lợi ích cá nhân được.",
+      "options": [
+        "Tôn trọng.",
+        "Đáp ứng.",
+        "Thoả mãn.",
+        "Đầy đủ."
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 25",
+        "Review_TT_HCM.csv:dòng 3"
+      ]
+    },
+    {
+      "id": "q054",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Theo Hồ Chí Minh, muốn xây dựng được chế độ dân chủ thì trước hết phải làm gì?",
+      "options": [
+        "Chống chủ nghĩa cá nhân.",
+        "Tăng cường sự lãnh đạo của Đảng.",
+        "Xây dựng và ban hành Hiến pháp.",
+        "Nâng cao tri thức của nhân dân."
+      ],
+      "answer": 0,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 27"
+      ]
+    },
+    {
+      "id": "q055",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Trong tư tưởng Hồ Chí Minh, nền văn hoá Việt Nam phải có tính chất gì?",
+      "options": [
+        "Cách mạng, khoa học, đại chúng.",
+        "Dân tộc, khoa học, đại chúng.",
+        "Khoa học, cách mạng, dân tộc.",
+        "Đại chúng, cách mạng, dân tộc."
+      ],
+      "answer": 1,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 28"
+      ]
+    },
+    {
+      "id": "q056",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Hồ Chí Minh đánh giá chủ nghĩa Mác – Lênin là:",
+      "options": [
+        "Học thuyết cách mạng phù hợp với dân tộc.",
+        "Khoa học về xây dựng chủ nghĩa cộng sản.",
+        "Lý luận tiến bộ nhất của thời đại mới.",
+        "Nền tảng của những con người cộng sản"
+      ],
+      "answer": 1,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 29"
+      ]
+    },
+    {
+      "id": "q057",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Theo Hồ Chí Minh, đâu là những nước trải qua chế độ dân chủ kiểu mới rồi tiến lên chủ nghĩa xã hội.",
+      "options": [
+        "Liên Xô, Trung Quốc, Việt Nam",
+        "Việt Nam, Liên Xô, các nước Đông Âu.",
+        "Trung Quốc, các nước Đông Âu, Việt Nam.",
+        "Các nước Đông Âu, Liên Xô, Trung Quốc."
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 30"
+      ]
+    },
+    {
+      "id": "q058",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Theo Hồ Chí Minh, điểm giống nhau của chủ nghĩa xã hội và chủ nghĩa cộng sản là?",
+      "options": [
+        "Không có giai cấp áp bức bóc lột",
+        "Không có sự quản lý của nhà nước",
+        "Không có sự lãnh đạo của Đảng Cộng sản",
+        "Không có vết tích gì của chế độ xã hội cũ"
+      ],
+      "answer": 0,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 23",
+        "Review_TT_HCM.csv:dòng 2"
+      ]
+    },
+    {
+      "id": "q059",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Theo Hồ Chí Minh, đâu là hình thức sở hữu tập thể của nhân dân lao động trong chủ nghĩa xã hội?",
+      "options": [
+        "Kinh tế hợp tác xã",
+        "Kinh tế quốc doanh",
+        "Kinh tế gia đình",
+        "Kinh tế tư nhân"
+      ],
+      "answer": 0,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 26",
+        "Review_TT_HCM.csv:dòng 7"
+      ]
+    },
+    {
+      "id": "q060",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Trong tư tưởng Hồ Chí Minh, đối với những tàn dư của xã hội cũ thì phải như thế nào?",
+      "options": [
+        "Phải chọn lọc để bảo tồn",
+        "Phải thay đổi thật triệt để",
+        "Phải hoàn toàn xóa bỏ",
+        "Phải chọn lọc để xóa bỏ"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 8"
+      ]
+    },
+    {
+      "id": "q061",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Theo Hồ Chí Minh, có ý thức làm chủ nhà nước và “mình vì mọi người, mọi người vì mình” thể hiện điều gì ở con người xã hội chủ nghĩa?",
+      "options": [
+        "Đạo đức và trí tuệ mới",
+        "Văn hóa và đạo đức mới",
+        "Tri thức và văn hóa mới",
+        "Tác phong và tư tưởng mới"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 9"
+      ]
+    },
+    {
+      "id": "q062",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Theo Hồ Chí Minh, nhân dân sẽ quyết định điều gì trong xây dựng chủ nghĩa xã hội?",
+      "options": [
+        "Thời gian",
+        "Nguồn lực",
+        "Tốc độ",
+        "Thành quả"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 10"
+      ]
+    },
+    {
+      "id": "q063",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Theo Hồ Chí Minh, điểm tương đồng của các tổ chức chính trị - xã hội trong xây dựng chủ nghĩa xã hội là?",
+      "options": [
+        "Đều hoạt động vì lợi ích của tổ chức",
+        "Đều hoạt động vì lợi ích của nhân dân lao động",
+        "Đều hoạt động theo lợi ích của các thành viên",
+        "Đều hoạt động theo sự lãnh đạo của Đảng Cộng sản"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 11"
+      ]
+    },
+    {
+      "id": "q064",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Chọn phương án sai: Theo tư tưởng Hồ Chí Minh, đặc trưng về mặt văn hóa của chủ nghĩa xã hội là:",
+      "options": [
+        "Không còn sự đối lập giữa lao động chân tay và lao động trí óc, giữa thành thị và nông thôn",
+        "Sức sản xuất luôn luôn phát triển với nền tảng phát triển khoa học – kỹ thuật, ứng dụng hiệu quả những thành tựu của khoa học, văn minh nhân loại",
+        "Con người được giải phóng, có điều kiện phát triển toàn diện, có sự hài hòa trong phát triển của xã hội và tự nhiên",
+        "Quan hệ xã hội lành mạnh, công bằng bình đẳng, không còn áp bức, bóc lột, bất công giữa người với người"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 42"
+      ]
+    },
+    {
+      "id": "q065",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Chọn phương án sai: Đặc trưng bản chất tổng quát của chủ nghĩa xã hội ở Việt Nam là:",
+      "options": [
+        "Chủ nghĩa xã hội là chế độ không còn người bóc lột người",
+        "Chủ nghĩa xã hội là một xã hội phát triển cao về văn hóa, đạo đức",
+        "Chủ nghĩa xã hội là một chế độ chính trị do giai cấp công nhân làm chủ",
+        "Chủ nghĩa xã hội là một chế độ xã hội có nền kinh tế phát triển cao gắn liền với sự phát triển của khoa học – kỹ thuật"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 44"
+      ]
+    },
+    {
+      "id": "q066",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Theo Hồ Chí Minh, đâu là các ngành kinh tế trọng điểm của nền kinh tế chủ nghĩa xã hội?",
+      "options": [
+        "Nông nghiệp, dịch vụ",
+        "Nông nghiệp, thương nghiệp",
+        "Công nghiệp, thương nghiệp",
+        "Công nghiệp, nông nghiệp"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 45"
+      ]
+    },
+    {
+      "id": "q067",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Theo Hồ Chí Minh, mục tiêu cao nhất của chủ nghĩa xã hội là gì?",
+      "options": [
+        "Mang lại dân chủ, tự do cho nhân dân",
+        "Nâng cao đời sống nhân dân",
+        "Giai cấp cần lao được giải phóng",
+        "Tất cả mọi người ai cũng có cơm ăn, áo mặc"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 46"
+      ]
+    },
+    {
+      "id": "q068",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Chọn phương án đúng: Hồ Chí Minh chỉ ra nhiệm vụ giải phóng con người một cách toàn diện, theo các cấp độ",
+      "options": [
+        "Giải phóng giai cấp, giải phóng dân tộc, giải phóng xã hội, giải phóng con người",
+        "Giải phóng dân tộc, giải phóng giai cấp, giải phóng xã hội, giải phóng con người",
+        "Giải phóng dân tộc, giải phóng giai cấp, giải phóng con người, giải phóng xã hội",
+        "Giải phóng giai cấp, giải phóng dân tộc, giải phóng con người, giải phóng xã hội"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 62"
+      ]
+    },
+    {
+      "id": "q069",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Lên chủ nghĩa xã hội không qua giai đoạn phát triển tư bản chủ nghĩa, theo Hồ Chí Minh là:",
+      "options": [
+        "Con đường lên CNXH ở Việt Nam",
+        "Con đường trực tiếp lên CNXH ở Việt Nam",
+        "Con đường tiến thẳng lên CNXH ở Việt Nam",
+        "Con đường quá độ lên CNXH ở Việt Nam"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 63"
+      ]
+    },
+    {
+      "id": "q070",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Quan điểm nào dưới đây thuộc về bản chất của chủ nghĩa xã hội trong tư tưởng Hồ Chí Minh?",
+      "options": [
+        "Chế độ chính trị do nhân dân sáng tạo",
+        "Chế độ chính trị do nhân dân làm chủ",
+        "Chế độ chính trị do Đảng làm chủ",
+        "Chế độ chính trị do nhà nước làm chủ"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 65"
+      ]
+    },
+    {
+      "id": "q071",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Chọn phương án đúng nhất: Theo Hồ Chí Minh, động lực của chủ nghĩa xã hội gồm:",
+      "options": [
+        "Động lực vật chất và tinh thần",
+        "Động lực tinh thần và bên ngoài",
+        "Động lực vật chất và bên trong",
+        "Động lực tinh thần và nội sinh"
+      ],
+      "answer": 0,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 71"
+      ]
+    },
+    {
+      "id": "q072",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Theo tư tưởng Hồ Chí Minh, con đường xây dựng chủ nghĩa xã hội ở Việt Nam là một con đường như thế nào?",
+      "options": [
+        "Con đường học hỏi và đón nhận sự hỗ trợ từ các nước xã hội chủ nghĩa anh em",
+        "Con đường có nhiều khó khăn, chông gai, phức tạp",
+        "Con đường cần đến sự hy sinh của nhiều người",
+        "Con đường khẳng định sự lãnh đạo đúng đắn của Đảng Cộng sản Việt Nam"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 76"
+      ]
+    },
+    {
+      "id": "q073",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Chọn phương án đúng: Theo tư tưởng Hồ Chí Minh, đặc trưng về mặt xã hội chủ nghĩa của chủ nghĩa xã hội là:",
+      "options": [
+        "Thực hiện chế độ sở hữu xã hội về tư liệu sản xuất và nguyên tắc phân phối theo nhu cầu",
+        "Thực hiện chế độ sở hữu xã hội về tư liệu sản xuất và nguyên tắc phân phối theo lao động",
+        "Thực hiện chế độ sở hữu nhà nước về tư liệu sản xuất và nguyên tắc phân phối theo nhu cầu",
+        "Thực hiện chế độ sở hữu nhà nước về tư liệu sản xuất và nguyên tắc phân phối theo lao động"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 78"
+      ]
+    },
+    {
+      "id": "q074",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Trong xây dựng chủ nghĩa xã hội, Hồ Chí Minh chủ trương đối xử với giai cấp tư sản dân tộc như thế nào?",
+      "options": [
+        "Không xóa bỏ quyền sở hữu tư liệu sản xuất của họ",
+        "Phát triển giai cấp này cả về số lượng và chất lượng",
+        "Đánh đổ họ với tư cách là giai cấp bóc lột",
+        "Xóa bỏ quyền sở hữu về tư liệu sản xuất của họ"
+      ],
+      "answer": 0,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 83"
+      ]
+    },
+    {
+      "id": "q075",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Theo Hồ Chí Minh, CNXH là một xã hội phát triển cao về",
+      "options": [
+        "Văn hóa, giáo dục",
+        "Giáo dục, chính trị",
+        "Văn hóa, đạo đức",
+        "Chính trị, đạo đức"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 84"
+      ]
+    },
+    {
+      "id": "q076",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Mục tiêu kinh tế theo Hồ Chí Minh là:",
+      "options": [
+        "Công nông nghiệp bền vững, khoa học – kỹ thuật tiên tiến, cách bóc lột theo chủ nghĩa tư bản được bỏ dần, đời sống vật chất của nhân dân ngày càng được cải thiện",
+        "Công nông nghiệp hiện đại, khoa học – kỹ thuật tiên tiến, cách bóc lột theo chủ nghĩa tư bản được bỏ dần, đời sống vật chất của nhân dân ngày càng được cải thiện",
+        "Công nông nghiệp tăng trưởng, khoa học – kỹ thuật tiên tiến, cách bóc lột theo chủ nghĩa tư bản được bỏ dần, đời sống vật chất của nhân dân ngày càng được cải thiện",
+        "Công nông nghiệp được chú trọng, khoa học – kỹ thuật tiên tiến, cách bóc lột theo chủ nghĩa tư bản được bỏ dần, đời sống vật chất của nhân dân ngày càng được cải thiện"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 87"
+      ]
+    },
+    {
+      "id": "q077",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Theo Hồ Chí Minh, mục tiêu tổng quát của chủ nghĩa xã hội là:",
+      "options": [
+        "Không ngừng cải thiện và nâng cao đời sống của nhân dân",
+        "Một nền kinh tế hiện đại, khoa học kĩ thuật tiên tiến",
+        "Phát triển mạnh mẽ khoa học – kĩ thuật, tư tưởng văn hóa tiến bộ",
+        "Đảm bảo quyền làm chủ của nhân dân lao động"
+      ],
+      "answer": 0,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 89"
+      ]
+    },
+    {
+      "id": "q078",
+      "chapter": "3",
+      "subchapter": "3.2",
+      "question": "Theo Hồ Chí Minh, mọi người được phát triển toàn diện với tinh thần làm chủ là đặc trưng thuộc khía cạnh nào trong chủ nghĩa xã hội?",
+      "options": [
+        "Kinh tế",
+        "Xã hội",
+        "Văn hóa",
+        "Chính trị"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 92"
+      ]
+    },
+    {
+      "id": "q079",
+      "chapter": "3",
+      "subchapter": "3.3",
+      "question": "Trong tư tưởng Hồ Chí Minh, đâu là tiền đề, là điều kiện tiên quyết để xây dựng chủ nghĩa xã hội?",
+      "options": [
+        "Kinh tế chủ nghĩa xã hội",
+        "Con người chủ nghĩa xã hội",
+        "Độc lập dân tộc thật sự",
+        "Giải phóng con người"
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 31",
+        "Review_TT_HCM.csv:dòng 6"
+      ]
+    },
+    {
+      "id": "q080",
+      "chapter": "3",
+      "subchapter": "3.3",
+      "question": "Nội dung nào đúng theo tư tưởng Hồ Chí Minh?",
+      "options": [
+        "Phải kết hợp nhuần nhuyễn dân tộc với giai cấp, độc lập dân tộc và chủ nghĩa xã hội, chủ nghĩa yêu nước với chủ nghĩa dân tộc",
+        "Phải kết hợp nhuần nhuyễn dân tộc với giai cấp, độc lập dân tộc và chủ nghĩa xã hội, chủ nghĩa yêu nước với chủ nghĩa nhân văn",
+        "Phải kết hợp nhuần nhuyễn dân tộc với giai cấp, độc lập dân tộc và chủ nghĩa xã hội, chủ nghĩa yêu nước với chủ nghĩa nhân đạo",
+        "Phải kết hợp nhuần nhuyễn dân tộc với giai cấp, độc lập dân tộc và chủ nghĩa xã hội, chủ nghĩa yêu nước với chủ nghĩa quốc tế"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 67"
+      ]
+    },
+    {
+      "id": "q081",
+      "chapter": "3",
+      "subchapter": "3.4",
+      "question": "Kiên trì con đường Hồ Chí Minh đã lựa chọn trong cách mạng Việt Nam nghĩa là gì?",
+      "options": [
+        "Hội nhập với thế giới",
+        "Thực hiện triệt để cuộc cách mạng dân tộc dân chủ nhân dân",
+        "Giữ vững nền độc lập dân tộc",
+        "Thực hiện mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 93"
+      ]
+    },
+    {
+      "id": "q082",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Theo Hồ Chí Minh, nhóm trung kiên lãnh đạo trong Đảng là nhóm người nào?",
+      "options": [
+        "Nhóm trí thức thành thị yêu nước.",
+        "Nhóm công nhân ở trong đồn điền.",
+        "Nhóm rất trung thành và hăng hái.",
+        "Nhóm bần cố nông bị áp bức bóc lột."
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 32"
+      ]
+    },
+    {
+      "id": "q083",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Theo Hồ Chí Minh, đối với những phần tử hủ hoá thì Đảng cần phải làm gì?",
+      "options": [
+        "Luôn luôn tẩy bỏ.",
+        "Ra sức triệt tiêu",
+        "Đẩy mạnh cảm hoá.",
+        "Tăng cương giáo dục."
+      ],
+      "answer": 0,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 33"
+      ]
+    },
+    {
+      "id": "q084",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam là tổ chức tồn tại trong",
+      "options": [
+        "Cách mạng.",
+        "Xã hội.",
+        "Toàn dân.",
+        "Giai cấp."
+      ],
+      "answer": 1,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 34"
+      ]
+    },
+    {
+      "id": "q085",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Theo Hồ Chí Minh, đảng viên phải kiên quyết hi sinh mọi lợi ích của cá nhân khi",
+      "options": [
+        "mâu thuẫn với lợi ích chung của Đảng.",
+        "mâu thuẫn với lợi ích chung của Dân.",
+        "thống nhất với lợi ích chung của Đảng.",
+        "thống nhất với lợi ích chung của Dân."
+      ],
+      "answer": 0,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 35"
+      ]
+    },
+    {
+      "id": "q086",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Theo Hồ Chí Minh, Đảng sẽ “hỏng” khi",
+      "options": [
+        "Không nêu cao tinh thần trách nhiệm.",
+        "xa rời quần chúng nhân dân.",
+        "Đảng viên không cố gắng phát triển.",
+        "che giấu những khuyết điểm của mình."
+      ],
+      "answer": 3,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 36"
+      ]
+    },
+    {
+      "id": "q087",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Theo Hồ Chí Minh, một trong những điều kiện để Đảng kiểm soát quyền lực nhà nước có kết quả tốt là?",
+      "options": [
+        "Việc kiểm soát phải có tính hệ thống",
+        "Việc kiểm soát phải có tính thực chất.",
+        "Việc kiểm soát phải có tính kỷ luật.",
+        "Việc kiểm soát phải tuân theo pháp luật."
+      ],
+      "answer": 1,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 50"
+      ]
+    },
+    {
+      "id": "q088",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Theo Hồ Chí Minh, Đảng mà không có chủ nghĩa cũng như người không có gì?",
+      "options": [
+        "Học vấn",
+        "Của cải",
+        "Trí khôn",
+        "Sức mạnh"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 12"
+      ]
+    },
+    {
+      "id": "q089",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Trong tư tưởng Hồ Chí Minh, quần chúng cần phải có Đảng lãnh đạo để làm gì?",
+      "options": [
+        "Để hiểu được giá trị bình đẳng, tự do, bác ái",
+        "Để tập hợp sức mạnh cách mạng chống thực dân",
+        "Để nhận rõ tình hình, đường lối cách mạng đúng đắn",
+        "Để mang lại các giá trị của bản thân con người"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 13"
+      ]
+    },
+    {
+      "id": "q090",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Phong trào đấu tranh của công nhân Việt Nam không những chống lại áp bức giai cấp mà còn chống lại?",
+      "options": [
+        "Áp bức con người",
+        "Áp bức dân tộc",
+        "Áp bức chính trị",
+        "Áp bức xã hội"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 17"
+      ]
+    },
+    {
+      "id": "q091",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Chọn phương án đúng với tư tưởng Hồ Chí Minh?",
+      "options": [
+        "Phong trào yêu nước có trước phong trào công nhân",
+        "Phong trào yêu nước phụ thuộc vào phong trào công nhân",
+        "Phong trào yêu nước là phong trào đấu tranh của nông dân",
+        "Phong trào yêu nước có sau phong trào đấu tranh của trí thức"
+      ],
+      "answer": 0,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 19"
+      ]
+    },
+    {
+      "id": "q092",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Trong tư tưởng Hồ Chí Minh, để nhân dân trở thành lực lượng to lớn thì cần phải?",
+      "options": [
+        "Được đáp ứng nhu cầu của cuộc sống",
+        "Được tổ chức, được lãnh đạo",
+        "Được tham gia vào bộ máy chính quyền",
+        "Được giải phóng, được tự do"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 20"
+      ]
+    },
+    {
+      "id": "q093",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Chọn phương án đúng, trong tư tưởng Hồ Chí Minh:",
+      "options": [
+        "Đảng không phải là một tổ chức tự thân",
+        "Đảng là một tổ chức tự thân vì giai cấp vô sản",
+        "Đảng là tổ chức đấu tranh vì dân chủ của giai cấp vô sản",
+        "Đảng là tổ chức đấu tranh vì tự do của giai cấp vô sản"
+      ],
+      "answer": 0,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 38",
+        "Review_TT_HCM.csv:dòng 21"
+      ]
+    },
+    {
+      "id": "q094",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Theo tư tưởng Hồ Chí Minh, đâu là đánh giá về giai cấp công nhân?",
+      "options": [
+        "Là giai cấp thúc đẩy sự canh tân và chấn hưng của đất nước",
+        "Là giai cấp bắt gặp nguyên lý cách mạng sớm nhất",
+        "Là giai cấp có số lượng đông đảo nhất trong xã hội",
+        "Là giai cấp tiên tiến nhất trong sản xuất"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 66"
+      ]
+    },
+    {
+      "id": "q095",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Dựa trên cơ sở nào để Đảng Cộng sản Việt Nam có thể đề ra những mục tiêu, nhiệm vụ, phương pháp cách mạng phù hợp với từng giai đoạn lịch sử?",
+      "options": [
+        "Cơ sở thực tiễn sinh động",
+        "Cơ sở lợi ích của nhân dân",
+        "Cơ sở lý luận chủ nghĩa Mác – Lênin",
+        "Cơ sở đường lối chung"
+      ],
+      "answer": 0,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 69"
+      ]
+    },
+    {
+      "id": "q096",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Theo Hồ Chí Minh, điều kiện để Đảng giành được địa vị cầm quyền là?",
+      "options": [
+        "Đảng phải lãnh đạo nhân dân giành chính quyền",
+        "Đảng phải được dân tin, dân yêu, dân quý",
+        "Đảng phải có tư cách, phẩm chất, năng lực cần thiết",
+        "Đảng phải được sự thừa nhận rộng rãi của quần chúng nhân dân"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 72"
+      ]
+    },
+    {
+      "id": "q097",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Theo Hồ Chí Minh, để phát huy mọi khả năng trí tuệ sáng tạo của quần chúng, Đảng Cộng sản Việt Nam cần phải làm gì?",
+      "options": [
+        "Chăm lo phát triển giáo dục, bồi dưỡng nhân tài",
+        "Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân",
+        "Nâng cao đời sống vật chất và tinh thần của quần chúng",
+        "Thực hành triệt để dân chủ trong nội bộ Đảng"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 81"
+      ]
+    },
+    {
+      "id": "q098",
+      "chapter": "4",
+      "subchapter": "4.1",
+      "question": "Xuất phát từ cơ sở nào để Hồ Chí Minh nhận thấy cần phải có một đảng cộng sản để lãnh đạo phong trào cách mạng Việt Nam?",
+      "options": [
+        "Từ chỉ dẫn của chủ nghĩa Mác – Lênin về vấn đề dân tộc và cách mạng giải phóng giai cấp vô sản",
+        "Từ khát vọng làm cho nước nhà được hoàn toàn độc lập, người dân được hoàn toàn tự do",
+        "Từ lý tưởng độc lập của dân tộc gắn liền với chủ nghĩa xã hội là con đường tất yếu của cách mạng Việt Nam",
+        "Từ thực tiễn thất bại của các phong trào đấu tranh theo ý thức hệ phong kiến và ý thức hệ dân chủ tư sản"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 90"
+      ]
+    },
+    {
+      "id": "q099",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Theo Hồ Chí Minh, nhân dân làm chủ thì phải giữ đúng",
+      "options": [
+        "Bổn phận công dân.",
+        "Trách nhiệm công dân.",
+        "Năng lực công dân.",
+        "Đạo đức công dân."
+      ],
+      "answer": 3,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 42"
+      ]
+    },
+    {
+      "id": "q100",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Theo Hồ Chí Minh, để làm việc vì lợi ích toàn cục, vì lợi ích lâu dài của nhân dân thì người lãnh đạo phải?",
+      "options": [
+        "Cần, kiệm, liêm, chính",
+        "Chí công vô tư",
+        "Trung thành, tận tuỵ.",
+        "Vừa hiền lại vừa minh."
+      ],
+      "answer": 3,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 43"
+      ]
+    },
+    {
+      "id": "q101",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Theo Hồ Chí Minh, để hình thành một nhà nước hợp hiến, hợp pháp thì cần phải thay thế gì?",
+      "options": [
+        "Chế độ ra các sắc lệnh.",
+        "Chế độ hành chính quan liêu.",
+        "Chế độ tập trung bao cấp.",
+        "Chế độ chính trị hiện hành."
+      ],
+      "answer": 0,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 44"
+      ]
+    },
+    {
+      "id": "q102",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Trong TTHCM, đâu là công cụ quyền lực của nhân dân?",
+      "options": [
+        "Quân đội",
+        "Pháp luật",
+        "Công an.",
+        "Tài chính."
+      ],
+      "answer": 1,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 45"
+      ]
+    },
+    {
+      "id": "q103",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Theo Hồ Chí Minh, lẫn lộn giữa công và tội thể hiện điều gì của hệ thống pháp luật?",
+      "options": [
+        "Thiếu công tâm.",
+        "Thiếu khoan hồng.",
+        "Thiếu răn đe.",
+        "Thiếu nghiêm minh."
+      ],
+      "answer": 3,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 46"
+      ]
+    },
+    {
+      "id": "q104",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Chọn phương án đúng: theo Hồ Chí Minh, biện pháp phòng chống tiêu cực trong Nhà nước là?",
+      "options": [
+        "Nâng cao trình độ dân chủ trong xã hội.",
+        "Nâng cao trình độ dân trí trong xã hội.",
+        "Nâng cao trình độ văn hoá trong Đảng.",
+        "Nâng cao trình độ dân chủ trong Đảng"
+      ],
+      "answer": 0,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 47"
+      ]
+    },
+    {
+      "id": "q105",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Trong tư tưởng Hồ Chí Minh, một trong những biểu hiện của bệnh quan liêu trong đội ngũ cán bộ Nhà nước là?",
+      "options": [
+        "Trọng hình thức, không sâu sát.",
+        "Lãng phí sức lao động, tiền bạc",
+        "Lấy của công dùng vào việc tư",
+        "Bổ nhiệm bà con, bạn hữu thân quen."
+      ],
+      "answer": 0,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 48"
+      ]
+    },
+    {
+      "id": "q106",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Theo Hồ Chí Minh, để có thể kiểm soát quyền lực nhà nước cần phải làm gì",
+      "options": [
+        "Phát huy vai trò của công tác thanh tra.",
+        "Huy động sự giúp đỡ của quần chúng nhân dân.",
+        "Nâng cao chất lượng công tác kiểm tra.",
+        "Tăng cường kiểm soát nghị viện nhân dân."
+      ],
+      "answer": 1,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 49"
+      ]
+    },
+    {
+      "id": "q107",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Trong tư tưởng Hồ Chí Minh, nguyên nhân dẫn đến tình trạng ngông nghênh, cậy thế, cậy quyền của cán bộ quản lý nhà nước là?",
+      "options": [
+        "Do suy thoái về đạo đức cách mạng.",
+        "Do pháp luật chưa có tính răn đe.",
+        "Do tha hoá bởi nắm giữ quyền lực",
+        "Do quán tính có từ thời phong kiến."
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 51"
+      ]
+    },
+    {
+      "id": "q108",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Trong tư tưởng Hồ Chí Minh, ai có vị trí tối thượng trong mọi cấu tạo quyền lực?",
+      "options": [
+        "Địa chủ",
+        "Tư bản",
+        "Công nhân",
+        "Nhân dân"
+      ],
+      "answer": 3,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 24",
+        "Review_TT_HCM.csv:dòng 4"
+      ]
+    },
+    {
+      "id": "q109",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Theo Hồ Chí Minh, nếu đội ngũ cán bộ, công chức có các biểu hiện tư túng, chia rẽ, kiêu ngạo trong công việc Nhà nước sẽ dẫn đến điều gì?",
+      "options": [
+        "Sa vào chủ nghĩa cá nhân",
+        "Mất đoàn kết, gây rối cho công tác",
+        "Tình trạng đặc quyền, đặc lợi càng nặng nề",
+        "Tình trạng tham ô, lãng phí càng gia tăng"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 52"
+      ]
+    },
+    {
+      "id": "q110",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Theo Hồ Chí Minh, yếu tố nào là nền tảng của người cán bộ?",
+      "options": [
+        "Đạo đức",
+        "Trí tuệ",
+        "Ý chí",
+        "Tài năng"
+      ],
+      "answer": 0,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 53"
+      ]
+    },
+    {
+      "id": "q111",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Theo Hồ Chí Minh, cán bộ, công chức sẽ bị xử tội tử hình khi nào?",
+      "options": [
+        "Tham ô",
+        "Lãng phí",
+        "Đặc lợi",
+        "Quan liêu"
+      ],
+      "answer": 0,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 54"
+      ]
+    },
+    {
+      "id": "q112",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Theo Hồ Chí Minh, để người cán bộ, công chức thành thạo công việc, giỏi chuyên môn nghiệp vụ thì phải làm gì?",
+      "options": [
+        "Được đào tạo và tự mình luôn luôn học hỏi",
+        "Được bổ nhiệm vào những vị trí quan trọng",
+        "Được gần gũi với nhân dân, học hỏi quần chúng",
+        "Được rèn luyện trong thực tiễn đấu tranh cách mạng"
+      ],
+      "answer": 0,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 55"
+      ]
+    },
+    {
+      "id": "q113",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Trong tư tưởng Hồ Chí Minh, yêu cầu bắt buộc phải có đối với đội ngũ cán bộ, công chức là gì?",
+      "options": [
+        "Luôn là những người gần gũi, gắn bó với quần chúng nhân dân",
+        "Luôn là những người tận trung với nước, tận hiếu với dân",
+        "Luôn là những người đảng viên trung thành với Đảng",
+        "Luôn là những người chăm lo thực hiện tốt công việc nhà nước"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 56"
+      ]
+    },
+    {
+      "id": "q114",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Chọn phương án sai: Theo tư tưởng Hồ Chí Minh, sự tuyệt đối trung thành với cách mạng được người cán bộ, công chức thể hiện:",
+      "options": [
+        "Thường xuyên, hằng ngày, hằng giờ",
+        "Trong kết quả thực tiễn công tác",
+        "Qua lời nói khi tiếp xúc với nhân dân",
+        "Trong mọi lĩnh vực công tác"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 57"
+      ]
+    },
+    {
+      "id": "q115",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Theo Hồ Chí Minh, tiêu cực nào đều có trong hoạt động của bộ máy Nhà nước từ trung ương đến cơ sở?",
+      "options": [
+        "Chia rẽ",
+        "Quan liêu",
+        "Tham ô",
+        "Kiêu ngạo"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 58"
+      ]
+    },
+    {
+      "id": "q116",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Theo Hồ Chí Minh, “bênh vực lớp này chống lại lớp khác” là biểu hiện của tiêu cực nào trong cán bộ, công chức Nhà nước?",
+      "options": [
+        "Chia rẽ",
+        "Tư túng",
+        "Lợi ích nhóm",
+        "Kiêu ngạo"
+      ],
+      "answer": 0,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 59"
+      ]
+    },
+    {
+      "id": "q117",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Theo tư tưởng Hồ Chí Minh, trong hoạt động của Nhà nước, người cán bộ, công chức phải tiết kiệm gì?",
+      "options": [
+        "Giấy in, mực viết, máy móc",
+        "Vật chất và tinh thần",
+        "Sức lực và tiền của",
+        "Sức lao động, thời giờ, tiền của"
+      ],
+      "answer": 3,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 60"
+      ]
+    },
+    {
+      "id": "q118",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Theo Hồ Chí Minh, đâu là những căn bệnh cần đề phòng trong hoạt động của Nhà nước?",
+      "options": [
+        "Trái phép, cậy thế, hủ hóa, tư túng, chia rẽ, kiêu ngạo",
+        "Lên mặt, hách dịch, bè phái, chia rẽ, địa phương cục bộ",
+        "Lên mặt, hách dịch, tư túng, bè phái, kiêu ngạo, cục bộ",
+        "Trái phép, lên mặt, tư túng, kiêu ngạo, bè phái, chia rẽ"
+      ],
+      "answer": 0,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 61"
+      ]
+    },
+    {
+      "id": "q119",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Theo Hồ Chí Minh, đâu là biểu hiện của bệnh quan liêu trong đội ngũ cán bộ, công chức?",
+      "options": [
+        "Cậy mình trong cơ quan chính quyền để hách dịch với dân",
+        "Trọng hình thức mà không xem xét mọi mặt của công việc",
+        "Thấy người có tài có đức nhưng không vừa lòng mình thì đẩy ra",
+        "Lấy của công dùng vào việc tư quên cả thanh liêm, đạo đức"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 74"
+      ]
+    },
+    {
+      "id": "q120",
+      "chapter": "4",
+      "subchapter": "4.2",
+      "question": "Theo tư tưởng Hồ Chí Minh, trong mối quan hệ giữa bản thân mình với công việc, người cán bộ, công chức phải có tinh thần như thế nào?",
+      "options": [
+        "Mẫn cán",
+        "Khoa học",
+        "Nghiêm chỉnh",
+        "Sáng tạo"
+      ],
+      "answer": 0,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 88"
+      ]
+    },
+    {
+      "id": "q121",
+      "chapter": "5",
+      "subchapter": "5.1",
+      "question": "Trong tư tưởng Hồ Chí Minh, đoàn kết gắn liền với",
+      "options": [
+        "Đấu tranh",
+        "Thỏa hiệp",
+        "Hy sinh",
+        "Tiến bộ"
+      ],
+      "answer": 0,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 52",
+        "Review_TT_HCM.csv:dòng 22",
+        "phan duy anh.csv:dòng 2"
+      ]
+    },
+    {
+      "id": "q122",
+      "chapter": "5",
+      "subchapter": "5.1",
+      "question": "Khái niệm “dân” và “nhân dân” trong tư tưởng Hồ Chí Minh được hiểu là?",
+      "options": [
+        "Người Việt Nam ở trong nước và kiều bào nước ngoài",
+        "Mọi con dân nước Việt, mọi con rồng cháu Tiên",
+        "54 dân tộc anh em",
+        "Công nhân, nông dân và trí thức"
+      ],
+      "answer": 1,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 53",
+        "Review_TT_HCM.csv:dòng 23",
+        "phan duy anh.csv:dòng 3"
+      ]
+    },
+    {
+      "id": "q123",
+      "chapter": "5",
+      "subchapter": "5.1",
+      "question": "Chọn phương án đúng: Theo tư tưởng Hồ Chí Minh: Đoàn kết là",
+      "options": [
+        "“Điểm sáng”",
+        "“Điểm mẹ”",
+        "“Điểm lớn”",
+        "“Điểm gốc”"
+      ],
+      "answer": 1,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 54",
+        "Review_TT_HCM.csv:dòng 24",
+        "phan duy anh.csv:dòng 4"
+      ]
+    },
+    {
+      "id": "q124",
+      "chapter": "5",
+      "subchapter": "5.1",
+      "question": "Trong tư tưởng Hồ Chí Minh, đâu là mẫu số chung để quy tụ các tầng lớp, giai cấp, đảng phái, dân tộc, tôn giáo vào mặt trận?",
+      "options": [
+        "Dân chủ, hòa bình",
+        "Độc lập, tự do",
+        "Tự do, bình đẳng",
+        "Tự do, hạnh phúc"
+      ],
+      "answer": 1,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 55",
+        "Review_TT_HCM.csv:dòng 25",
+        "phan duy anh.csv:dòng 5"
+      ]
+    },
+    {
+      "id": "q125",
+      "chapter": "5",
+      "subchapter": "5.1",
+      "question": "Theo Hồ Chí Minh, khối đại đoàn kết dân tộc chỉ có thể thực hiện bền chặt và lâu dài khi?",
+      "options": [
+        "Toàn dân giác ngộ con đường cách mạng vô sản",
+        "Toàn dân phát huy lòng yêu nước",
+        "Toàn dân có sự thống nhất cao độ về mục tiêu và lợi ích",
+        "Toàn dân có sự lãnh đạo của Đảng Cộng sản Việt Nam"
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 56",
+        "Review_TT_HCM.csv:dòng 26",
+        "phan duy anh.csv:dòng 6"
+      ]
+    },
+    {
+      "id": "q126",
+      "chapter": "5",
+      "subchapter": "5.1",
+      "question": "Chọn phương án đúng trong các phương án sau theo lời dạy của Chủ tịch Hồ Chí Minh?",
+      "options": [
+        "“Khó trăm lần không dân cũng chịu, dễ vạn lần dân liệu cũng xong”",
+        "“Dễ vạn lần không dân cũng chịu, khó trăm lần dân liệu cũng xong”",
+        "“Khó vạn lần không dân cũng chịu, dễ trăm lần dân liệu cũng xong”",
+        "“Dễ mười lần không dân cũng chịu, khó trăm lần dân liệu cũng xong”"
+      ],
+      "answer": 3,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 57",
+        "Review_TT_HCM.csv:dòng 27",
+        "phan duy anh.csv:dòng 7"
+      ]
+    },
+    {
+      "id": "q127",
+      "chapter": "5",
+      "subchapter": "5.1",
+      "question": "Trong tư tưởng Hồ Chí Minh, trong quá trình xây dựng khối đại đoàn kết toàn dân, phải đứng vững trên lập trường của giai cấp nào?",
+      "options": [
+        "Tư sản",
+        "Tiểu tư sản",
+        "Nông dân",
+        "Công nhân"
+      ],
+      "answer": 3,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 58",
+        "Review_TT_HCM.csv:dòng 28",
+        "phan duy anh.csv:dòng 8"
+      ]
+    },
+    {
+      "id": "q128",
+      "chapter": "5",
+      "subchapter": "5.1",
+      "question": "Chọn phương án đúng nhất trong các phương án sau: Theo tư tưởng Hồ Chí Minh, sức mạnh dân tộc Việt Nam là gì?",
+      "options": [
+        "Sức mạnh của giai cấp công nhân dưới sự lãnh đạo của Đảng.",
+        "Sức mạnh của khối liên minh công – nông – trí dưới sự lãnh đạo của Đảng.",
+        "Sức mạnh tổng hợp của các yếu tố vật chất và tinh thần.",
+        "Sức mạnh tổng hợp của các yếu tố nội sinh và ngoại sinh."
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 59",
+        "Review_TT_HCM.csv:dòng 29",
+        "phan duy anh.csv:dòng 9"
+      ]
+    },
+    {
+      "id": "q129",
+      "chapter": "5",
+      "subchapter": "5.1",
+      "question": "Theo Hồ Chí Minh, vị trí của Đảng Cộng sản Việt Nam trong Mặt trận dân tộc thống nhất là gì?",
+      "options": [
+        "Đại biểu của giai cấp công nhân trong Mặt trận",
+        "Thành viên của Mặt trận",
+        "Lực lượng lãnh đạo của Mặt trận",
+        "Vừa là thành viên, vừa là lực lượng lãnh đạo Mặt trận"
+      ],
+      "answer": 3,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 61",
+        "Review_TT_HCM.csv:dòng 31",
+        "phan duy anh.csv:dòng 11"
+      ]
+    },
+    {
+      "id": "q130",
+      "chapter": "5",
+      "subchapter": "5.1",
+      "question": "Theo Hồ Chí Minh, để có thể tập hợp, quy tụ mọi lực lượng vào khối đại đoàn kết dân tộc cần có điều kiện gì?",
+      "options": [
+        "Phải thức tỉnh thân phận nô lệ của mỗi một con người",
+        "Phải trân trọng mặt thiện của mỗi một con người",
+        "Phải hiểu rõ hoàn cảnh của mỗi một con người",
+        "Phải khơi dậy lòng yêu nước của mỗi một con người"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 73"
+      ]
+    },
+    {
+      "id": "q131",
+      "chapter": "5",
+      "subchapter": "5.1",
+      "question": "Theo Hồ Chí Minh, Đảng Cộng sản sẽ cung cấp cho Mặt trận dân tộc thống nhất điều gì?",
+      "options": [
+        "Lực lượng cách mạng đúng đắn",
+        "Phương hướng hoạt động đúng đắn",
+        "Sách lược hoạt động đúng đắn",
+        "Lý luận cách mạng đúng đắn"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 91"
+      ]
+    },
+    {
+      "id": "q132",
+      "chapter": "5",
+      "subchapter": "5.1",
+      "question": "Theo tư tưởng Hồ Chí Minh, nguyên tắc hoạt động của Mặt trận dân tộc thống nhất là gì?",
+      "options": [
+        "Tập trung dân chủ, dưới sự lãnh đạo của Đảng Cộng sản Việt Nam.",
+        "Hợp tác thống nhất, bình đẳng giữa các giai cấp, tầng lớp, đảng phái",
+        "Hiệp thương dân chủ, bảo đảm đoàn kết ngày càng rộng rãi và bền vững",
+        "Tự do dân chủ, tôn trọng mọi ý kiến và nguyện vọng của các thành viên"
+      ],
+      "answer": 2,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 95"
+      ]
+    },
+    {
+      "id": "q133",
+      "chapter": "5",
+      "subchapter": "5.1",
+      "question": "Tên gọi nào dưới đây không phải là tên gọi của Mặt trận dân tộc thống nhất qua các thời kỳ?",
+      "options": [
+        "Mặt trận Việt Minh",
+        "Mặt trận dân tộc giải phóng miền Nam Việt Nam",
+        "Mặt trận Việt – Miên – Lào",
+        "Mặt trận Tổ quốc Việt Nam"
+      ],
+      "answer": 2,
+      "sources": [
+        "Quiz trên lớp của thầy PDA @ HK222.csv:dòng 60",
+        "Review_TT_HCM.csv:dòng 30",
+        "phan duy anh.csv:dòng 10"
+      ]
+    },
+    {
+      "id": "q134",
+      "chapter": "6",
+      "subchapter": "6.1",
+      "question": "Theo Hồ Chí Minh, phương châm xây dựng nền văn hóa xã hội chủ nghĩa là gì?",
+      "options": [
+        "Cách mạng, khoa học, nhân văn",
+        "Dân tộc, khoa học, đại chúng",
+        "Cách mạng, khoa học, đại chúng",
+        "Dân tộc, cách mạng, đại chúng"
+      ],
+      "answer": 1,
+      "sources": [
+        "Review_TT_HCM.csv:dòng 49"
+      ]
+    }
+  ]
+}
